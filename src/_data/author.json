@@ -165,7 +165,8 @@
       "companyName": "Deloitte Singapore",
       "title": "Consultant (Cyber Risk)",
       "jd": [
-        "Conducted Network and Web Application Penetration Testing, identifying vulnerabilities that enhanced overall security posture.",
+        "Delivered 20+ penetration tests across web applications, mobile apps, APIs, networks and thick clients for government and healthcare clients.",
+        "Identified an IDOR in an unauthenticated URL that exposed users' uploaded images.",
         "Conducted source code reviews, enhancing code quality and identifying potential vulnerabilities.",
         "Conducted engagements for Singapore government agencies and healthcare, enhancing collaboration and improving service delivery.",
         "Facilitated kick-off meetings to define the scope of engagements, ensuring all stakeholders had a clear understanding of project objectives.",
