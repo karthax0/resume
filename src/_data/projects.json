@@ -1,7 +1,7 @@
 [
   {
     "industry": "Offensive Security Write-ups",
-    "details": "Write-ups of machines and labs I have completed, published at https://blog.karthax.ovh.",
+    "details": "Write-ups of machines and labs I have completed, published on my website.",
     "role": [
       "Completed and documented 13+ machines on Hack The Box and Proving Grounds.",
       "Built and attacked a GOAD-Light Active Directory lab."
